@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>יצירת DIV עם שם פרטי ומשפחה</title>
+    <link rel="stylesheet" href="mystyle.css">
+</head>
+<body>
+    <div class="container">
+        <h1> כרטיסי שמות</h1>
+        <p class="description">לחץ על הכפתורים להוספת שמות חדשים</p>
+        
+        <div class="buttons-container">
+            <button class="btn" onclick="createNameDiv('יוסי', 'כהן')">הוסף יוסי כהן</button>
+            <button class="btn" onclick="createNameDiv('מרים', 'לוי')">הוסף מרים לוי</button>
+            <button class="btn" onclick="createNameDiv('דני', 'רבין')">הוסף דני רבין</button>
+            <button class="btn clear-btn" onclick="clearAllNames()">נקה הכל</button>
+        </div>
+        
+        <div id="names-display" class="names-display">
+      
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
